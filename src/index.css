@@ -70,3 +70,10 @@ body {
   font-weight: 600;
   color: #e6eaf2a8;
 }
+
+.card_middlePortion-items_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
