@@ -25,7 +25,12 @@ function Card() {
         <Stats label="Earned" value="$15K+" />
         <Stats label="Rate" value="$80/hr" />
       </div>
-      <div className="card_lowerPortion"></div>
+      <div className="card_lowerPortion">
+        <Info detail="Get in touch" />
+        <div className="card-lowerPortion_bookmarkBtn">
+          <FiBookmark />{" "}
+        </div>
+      </div>
     </div>
   );
 }

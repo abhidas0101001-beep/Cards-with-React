@@ -3,7 +3,12 @@ import Card from "./Components/Card";
 
 function App() {
   return (
-    <div>
+    <div className="cards_container">
+      <Card />
+      <Card />
+      <Card />
+      <Card />
+      <Card />
       <Card />
     </div>
   );
