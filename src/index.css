@@ -136,3 +136,23 @@ body {
   cursor: pointer;
   transition: all 0.2s ease;
 }
+
+/* Main app is built, just want some hover effects so the code below */
+
+.Parent:hover {
+  transform: translateY(-4px) scale(1.02);
+}
+
+.card_upperPortion img:hover {
+  transform: scale(1.08);
+}
+
+.card_lowerPortion .info_chip:hover,
+.card-lowerPortion_bookmarkBtn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.card_upperPortion h2:hover {
+  cursor: pointer;
+}
